@@ -17,7 +17,7 @@ const Showcase: React.FC = () => {
              <img 
                src="1000131207.jpg" 
                onError={(e) => {
-                 e.currentTarget.src='https://placehold.co/400x500/f5f5f4/a8a29e?text=Layout+Semanal'; 
+                 e.currentTarget.src='https://github.com/esternevesr-netizen/planner2026/blob/8629f605d8d56106cb57d3f09c8b477f79a1da6d/WhatsApp%20Image%202025-12-11%20at%2021.09.06.jpeg'; 
                  e.currentTarget.classList.add('opacity-50');
                }}
                alt="Layout Semanal" 
